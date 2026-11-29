@@ -7,5 +7,6 @@
 | Л1 — Підготовка даних | [l1-data-prep](l1-data-prep) |
 | Л2 — Сегментація й пошук закономірностей | [l2-analysis](l2-analysis) |
 | Л3 — Рішення з ціною помилки | [l3-decision](l3-decision) |
+| КП — М'які обчислення | [kp-soft-computing](kp-soft-computing) |
 
 Дані варіанта в репозиторій не додано.
